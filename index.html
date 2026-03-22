@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Portifolio pessoal com apresentacao, formacao, projetos e contato."
+  >
+  <title>Portifolio Pessoal | Samuel Oliveira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="nav">
+      <a class="brand" href="#inicio">Samuel Oliveira</a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Abrir menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="menu">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formacao</a>
+        <a href="#portfolio">Portifolio</a>
+        <a href="#contato">Contato</a>
+        <button class="theme-toggle" type="button" aria-label="Alternar tema">
+          <span class="theme-toggle__text">Tema</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero__content">
+      <p class="eyebrow">Fundamentos de Programacao Web</p>
+      <h1>Portifolio pessoal com foco em interfaces claras, responsivas e funcionais.</h1>
+      <p class="hero__text">
+        Este projeto apresenta meu perfil, minha formacao, alguns trabalhos e um canal
+        de contato com validacao em JavaScript.
+      </p>
+
+      <div class="hero__actions">
+        <a class="button button--primary" href="#portfolio">Ver projetos</a>
+        <a class="button button--ghost" href="#contato">Entrar em contato</a>
+      </div>
+    </div>
+
+    <div class="hero__panel">
+      <p class="hero__panel-label">Resumo rapido</p>
+      <ul class="hero__list">
+        <li>HTML semantico</li>
+        <li>CSS responsivo</li>
+        <li>JavaScript puro</li>
+        <li>Menu mobile e tema claro/escuro</li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--split" id="sobre">
+      <div>
+        <p class="section__tag">Sobre mim</p>
+        <h2>Quem sou eu</h2>
+      </div>
+
+      <div class="card">
+        <p>
+          Meu nome e Samuel e estou em desenvolvimento na area de tecnologia, com
+          interesse em criacao de interfaces, organizacao visual e boas praticas de
+          desenvolvimento web.
+        </p>
+        <p>
+          Gosto de aprender por meio de projetos praticos, explorando HTML, CSS e
+          JavaScript para transformar ideias em experiencias digitais simples e bem
+          estruturadas.
+        </p>
+        <div class="pill-list">
+          <span>Aprendizado continuo</span>
+          <span>Design responsivo</span>
+          <span>JavaScript</span>
+          <span>Organizacao visual</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--grid">
+      <article class="info-card">
+        <h3>Hobbies</h3>
+        <p>
+          Gosto de estudar tecnologia, ouvir musica, assistir conteudos sobre design,
+          testar novas ferramentas e desenvolver paginas para treinar meus conhecimentos.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <h3>Objetivo</h3>
+        <p>
+          Construir uma base solida em desenvolvimento web e evoluir para projetos cada
+          vez mais completos, com foco em qualidade visual e boa experiencia de uso.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <h3>Destaque do site</h3>
+        <p>
+          Este portifolio foi criado como pagina unica, com navegacao por secoes,
+          formulario validado por JavaScript e suporte a tema claro e escuro.
+        </p>
+      </article>
+    </section>
+
+    <section class="section" id="formacao">
+      <div class="section__heading">
+        <p class="section__tag">Formacao</p>
+        <h2>Minha trajetoria academica</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline__item">
+          <span class="timeline__year">Atual</span>
+          <div>
+            <h3>Bacharelado em Engenharia de Software</h3>
+            <p>
+              Formacao atual voltada para desenvolvimento de software, arquitetura de
+              sistemas, engenharia de requisitos, qualidade e boas praticas de projeto.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline__item">
+          <span class="timeline__year">2023 - 2024</span>
+          <div>
+            <h3>Analise e Desenvolvimento de Software - COTIL</h3>
+            <p>
+              Formacao tecnica realizada no COTIL durante os anos de 2023 e 2024,
+              contribuindo para minha base em tecnologia, organizacao de projetos e
+              desenvolvimento pratico.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline__item">
+          <span class="timeline__year">Idiomas</span>
+          <div>
+            <h3>Portugues e objetivo de aprender ingles</h3>
+            <p>
+              Tenho portugues como idioma principal e pretendo aprender ingles para
+              ampliar meu acesso a conteudos tecnicos, documentacoes e oportunidades na
+              area de tecnologia.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section__heading">
+        <p class="section__tag">Portifolio</p>
+        <h2>Projetos e exercicios</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project-card">
+          <p class="project-card__label">Projeto 01</p>
+          <h3>SCP Foundation Archive</h3>
+          <p>
+            Pagina tematica inspirada no universo da Fundacao SCP, com visual de arquivo
+            confidencial, registros de anomalias, classificacoes de risco e cadastro de
+            pesquisador.
+          </p>
+          <a
+            href="https://samuel-oliveira762.github.io/projeto-scp-foundation/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abrir projeto SCP Foundation Archive"
+          >Visualizar</a>
+        </article>
+
+        <article class="project-card">
+          <p class="project-card__label">Projeto 02</p>
+          <h3>GameVault</h3>
+          <p>
+            Portal gamer com catalogo, ranking, agenda de eventos e pagina de cadastro
+            para a comunidade.
+          </p>
+          <a
+            href="https://samuel-oliveira762.github.io/projeto-gamevault/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abrir projeto GameVault"
+          >Visualizar</a>
+        </article>
+
+        <article class="project-card">
+          <p class="project-card__label">Projeto 03</p>
+          <h3>Orbit Travel</h3>
+          <p>
+            Projeto editorial de viagens com visual de atlas, curadoria de rotas e
+            cadastro de interesse para novos roteiros.
+          </p>
+          <a
+            href="https://samuel-oliveira762.github.io/projeto-orbit-travel/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abrir projeto Orbit Travel"
+          >Visualizar</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="section__heading">
+        <p class="section__tag">Contato</p>
+        <h2>Vamos conversar</h2>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-copy card">
+          <h3>Informacoes</h3>
+          <p>
+            Use o formulario ao lado para enviar uma mensagem. Os campos sao validados
+            em JavaScript antes do envio.
+          </p>
+          <ul class="contact-list">
+            <li>Email: samuel@gmail.com</li>
+            <li>Cidade: Limeira - SP</li>
+            <li>Disponibilidade: projetos academicos e estudos</li>
+          </ul>
+        </div>
+
+        <form class="contact-form card" id="contact-form" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Digite seu nome">
+          <small class="error-message" data-error-for="nome"></small>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="voce@dominio.com">
+          <small class="error-message" data-error-for="email"></small>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="5"
+            placeholder="Escreva sua mensagem"
+          ></textarea>
+          <small class="error-message" data-error-for="mensagem"></small>
+
+          <button class="button button--primary" type="submit">Enviar mensagem</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Projeto academico desenvolvido com HTML, CSS e JavaScript puro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
